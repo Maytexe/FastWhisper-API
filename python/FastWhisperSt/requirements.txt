@@ -1,0 +1,15 @@
+# Core dependencies
+fastapi==0.136.1
+uvicorn[standard]==0.47.0
+python-multipart==0.0.28
+
+# Whisper and ML
+faster-whisper==1.2.1
+numpy==2.4.5
+
+# Configuration
+pydantic==2.10.6
+pydantic-settings==2.7.2
+python-dotenv==1.2.2
+
+# Logging and monitoring
